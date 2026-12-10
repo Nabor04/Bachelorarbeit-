@@ -1,4 +1,4 @@
-# Bachelorarbeit-
+# Bachelorarbeit
 Hier dokumentiere ich die theoretischen Grundlagen und die praktische Umsetzung meiner Bachelorarbeit.
 - [Theorie](./Theorie/) – Quellen und Grundlagen der Arbeit.
 - [Praxis](./Praxis/) – Code und Unterlagen zur Umsetzung.
